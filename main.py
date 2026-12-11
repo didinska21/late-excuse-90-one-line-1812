@@ -1,3 +1,5 @@
+"""Write the one-line late excuse entry to /output/entry.txt."""
+
 from pathlib import Path
 
 

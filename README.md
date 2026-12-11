@@ -15,3 +15,7 @@ python3 main.py
 ```
 
 This writes the entry with a trailing newline to `/output/entry.txt`, creating parent directories as needed.
+
+## Verification
+
+Ran `python3 main.py` locally: `/output/entry.txt` is 98 bytes — the 97-character line plus one trailing newline, inside the 200-character limit. Deterministic, stdlib only, no network.
